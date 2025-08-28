@@ -1,10 +1,10 @@
-#App de Tarefas com Chat IA em Flutter
-##Visão Geral
+# App de Tarefas com Chat IA em Flutter
+## Visão Geral
 Este é um aplicativo completo de lista de tarefas (To-Do List) desenvolvido em Flutter. O grande diferencial do projeto é a integração com um assistente de chat inteligente, que utiliza um backend com GPT para ajudar o usuário a criar e organizar suas tarefas de forma conversacional.
 
 O projeto foi intencionalmente desenvolvido em um único arquivo para ser facilmente testado em ambientes online como o DartPad, demonstrando a capacidade de estruturar um aplicativo funcional mesmo sob essa restrição.
 
-##Funcionalidades Principais
+## Funcionalidades Principais
 ✅ Autenticação de Usuário: Sistema completo de Login e Cadastro para persistência de dados por usuário.
 
 📝 Gerenciamento de Tarefas: Crie, complete, reordene e exclua tarefas com uma interface intuitiva e gestos de deslizar.
@@ -23,7 +23,7 @@ Apenas visualizar a sugestão e continuar a conversa.
 
 🧭 Navegação Simplificada: Um menu lateral (Drawer) permite alternar facilmente entre a tela de tarefas, o chat e iniciar novas conversas.
 
-##Arquitetura e Tecnologias
+## Arquitetura e Tecnologias
 Frontend: Desenvolvido 100% em Flutter com a linguagem Dart, focando em uma componentização clara e gerenciamento de estado local (StatefulWidget).
 
 Comunicação com Backend: O aplicativo consome uma API REST para todas as operações de backend, incluindo:
@@ -36,7 +36,7 @@ Interação com o modelo de linguagem GPT para as respostas do chat, onde a API 
 
 Estrutura de Código: Como um desafio e requisito, todo o código foi consolidado em um arquivo único (main.dart). Esta abordagem demonstra a capacidade de organizar a lógica de UI, estado e serviços de forma coesa, mesmo sem a separação tradicional de arquivos.
 
-##Como Executar
+## Como Executar
 A maneira mais simples de testar este aplicativo é através do DartPad.
 
 Acesse https://dartpad.dev.
@@ -47,7 +47,7 @@ Cole o código no editor do DartPad.
 
 Clique em Run para executar o aplicativo na interface web.
 
-##Objetivo do Projeto
+## Objetivo do Projeto
 Este projeto serve como uma peça de portfólio para demonstrar habilidades práticas no desenvolvimento de aplicativos móveis com Flutter. Ele abrange desde a construção de interfaces de usuário ricas e animadas até a integração com serviços de backend complexos, mostrando proficiência em:
 
 Desenvolvimento de UI com Flutter.
